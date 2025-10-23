@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catalog - Nayra Bloom</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Nayra Bloom</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="catalog.html" class="active">Catalog</a>
+      <a href="contact.html">Contact</a>
+      <a href="#" class="cart">🛒 <span id="cart-count">0</span></a>
+    </nav>
+  </header>
+
+  <section class="catalog-page">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="hydra.avif">
+        <h3>Hydra Glow Cream</h3>
+        <p>Moisturizer lembut untuk kulit sehat & bercahaya.</p>
+        <p class="price">Rp1.100.000</p>
+        <button onclick="addToCart('Hydra Glow Cream', 210000)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="brush.jpg">
+        <h3>Luxury Brush Set</h3>
+        <p>Kuaskan kecantikanmu dengan set brush premium.</p>
+        <p class="price">Rp685.000</p>
+        <button onclick="addToCart('Luxury Brush Set', 185000)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="lip.avif">
+        <h3>Velvet Kiss Lip Tint</h3>
+        <p>Warna lembut dan tahan lama sepanjang hari.</p>
+        <p class="price">Rp999.000</p>
+        <button onclick="addToCart('Velvet Kiss Lip Tint', 99000)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nayra Bloom. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
+
